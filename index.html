@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dawood Ashraf | Personal Website</title>
+  <style>
+    /* --- GLOBAL STYLES --- */
+    body {
+      font-family: 'Courier New', Courier, monospace;
+      background-color: #0f0f0f;
+      color: #eaeaea;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    h1, h2 {
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    a {
+      transition: color 0.3s ease, background 0.3s ease;
+    }
+
+    /* --- HEADER --- */
+    header {
+      background: linear-gradient(135deg, #000000, #1f1f1f);
+      color: white;
+      padding: 3em 1em;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(255,255,255,0.1);
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 0.3em;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #aaa;
+    }
+
+    /* --- NAVIGATION --- */
+    nav {
+      background-color: #111;
+      text-align: center;
+      padding: 10px 0;
+      box-shadow: 0 2px 4px rgba(255,255,255,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      color: #eaeaea;
+      text-decoration: none;
+      padding: 14px 25px;
+      display: inline-block;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      background-color: white;
+      color: black;
+      border-radius: 5px;
+    }
+
+    /* --- MAIN --- */
+    main {
+      padding: 40px;
+      max-width: 950px;
+      margin: 40px auto;
+      background: #1a1a1a;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.05);
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    section h2 {
+      color: white;
+      border-bottom: 2px solid white;
+      display: inline-block;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+
+    section p {
+      color: #ccc;
+      font-size: 1.05em;
+    }
+
+    /* --- PROFILE IMAGE --- */
+    img.profile {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      display: block;
+      margin: 20px auto;
+      border: 3px solid white;
+      box-shadow: 0 4px 10px rgba(255,255,255,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    img.profile:hover {
+      transform: scale(1.05);
+    }
+
+    /* --- HOBBIES BOX --- */
+    .hobby-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .hobby-card {
+      background-color: #0f0f0f;
+      border: 1px solid #333;
+      border-radius: 10px;
+      padding: 15px 20px;
+      width: 250px;
+      text-align: center;
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+
+    .hobby-card:hover {
+      background-color: white;
+      color: black;
+      transform: translateY(-5px);
+    }
+
+    /* --- SOCIAL LINKS --- */
+    .social-links a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .social-links a:hover {
+      color: #999;
+    }
+
+    /* --- FOOTER --- */
+    footer {
+      background-color: black;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 0.9em;
+      margin-top: 40px;
+      letter-spacing: 1px;
+    }
+
+    footer p {
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dawood Ashraf</h1>
+    <p>Student • Muslim • Entrepreneur</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="home">
+      <h2>Welcome</h2>
+      <p>Hey there! My name is <strong>Dawood Ashraf</strong>, and I live in New York City with cultural roots from Gujarat, Pakistan. Welcome to my personal website — a space where I share a bit about myself, my interests, and what drives me every day.</p>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="https://via.placeholder.com/160" alt="Profile Picture" class="profile">
+      <p>I’m a student who’s passionate about learning, creativity, and technology. I love exploring new skills, understanding how things work, and creating meaningful projects. My values revolve around hard work, curiosity, and making a positive impact on others.</p>
+    </section>
+
+    <section id="hobbies">
+      <h2>Hobbies & Interests</h2>
+      <div class="hobby-list">
+        <div class="hobby-card">⚽ Playing Sports</div>
+        <div class="hobby-card">📖 Reading & Understanding the Qur'an</div>
+        <div class="hobby-card">💻 Learning New Skills</div>
+        <div class="hobby-card">🎣 Fishing</div>
+        <div class="hobby-card">👨‍👩‍👧 Spending Time with Family</div>
+      </div>
+    </section>
+
+    
